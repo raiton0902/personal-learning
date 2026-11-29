@@ -91,4 +91,4 @@ Other learning skills found during the initial research include [SugarMGP/study.
 
 ## Publication and reuse
 
-No license has been selected yet. Before inviting others to modify or redistribute the project, add a license that states the permissions you want to grant. The linked papers are not included in this repository and retain their own rights.
+Released under the MIT License, see [LICENSE](LICENSE). You may use, modify, and redistribute it, including commercially, provided the copyright notice and license text travel with it. The linked papers are not included in this repository and retain their own rights.
